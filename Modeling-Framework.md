@@ -13,16 +13,17 @@ This serves to be a framework that can be followed when approaching a potential 
    What does the execution of the model look like?  Does someone have to take the model outputs and do something with it?  Will it be used to make certain decisions?  What are these decisions?  Why these decisions?  
    Do you need to interpret the results you are showing, or why the model provides a certain result?  For example: in credit, you might need to provide people with a reason they were declined for a Credit
 
-  What are some technical requirements around deployment of the model?  Do you have the data available in an automated manner?  Do you have a place to run this model with NO human intervention, unless something breaks
+   What are some technical requirements around deployment of the model?  Do you have the data available in an automated manner?  Do you have a place to run this model with NO human intervention, unless something breaks
 
 
 2. Define the target variable:  
   A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of
 
-  Example: Predicting client attrition
+ Example: Predicting client attrition
    Has a client left when they delete their account?  
    Or when they stop using your product? 
    For how long would they need to have stopped the service before considering that they left? (this might involve some analysis beforehand)  
+   Are there different reasons available for leaving?  Are they all relevant?  Are some of them?  Are they logged appropriately - maybe some of them are logged as it is the first reason on a dropdown list?
    
 
 
