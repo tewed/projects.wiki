@@ -36,8 +36,8 @@ This serves to be a framework that can be followed when approaching a potential 
   You might want to predict that a client will leave (classification), but you also need the model to be interpreted by a human user, either with knowledge of machine learning, or a lay person - this might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests   
 
   What are the baseline measures you are trying to beat?  
-  How are you evaluating the accuracy of the model?  Which measures and why?  
-  What are acceptable criteria for the model and its accuracy?    
+  How are you evaluating the how well the model performs? Why these and not others?  
+  What are acceptable criteria for the model and this measure? What is the baseline value you are trying to beat?    
   
   
 
