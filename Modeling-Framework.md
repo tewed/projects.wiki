@@ -22,9 +22,9 @@ This serves to be a framework that can be followed when approaching a potential 
 ***
 ###  Example: Predicting client attrition   
    Has a client left when they physically delete/close their account?  
-   Or when they stop using your product and become dormant (for example, 30 days)? How long of a dormancy period is sufficient?
+   Or when they stop using your product and become dormant (for example, 30 days)? How long of a dormancy period is sufficient?  
    For how long would they need to have stopped the service before considering that they left? (this might involve some analysis beforehand) 
-   Are they considered as having left at the START of the dormancy period (when they start becoming dormant), or only after they were dormant for   30 days (as per the example)?
+   Are they considered as having left at the START of the dormancy period (when they start becoming dormant), or only after they were dormant for   30 days (as per the example)?  
    Are there different reasons available for leaving?  Are they all relevant?  Are some of them?  Are they logged appropriately - maybe some of them are logged as it is the first reason on a dropdown list?
 ***
 
