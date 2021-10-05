@@ -41,3 +41,5 @@ This serves to be a framework that can be followed when approaching a potential 
   
   
 
+References:
+https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
