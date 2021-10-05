@@ -19,12 +19,15 @@ This serves to be a framework that can be followed when approaching a potential 
 2.  Define the target variable:  
   A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of
 
- Example: Predicting client attrition
-   Has a client left when they delete their account?  
+***
+###  Example: Predicting client attrition   
+   Has a client left when they physically delete/close their account?  
    Or when they stop using your product and become dormant (for example, 30 days)? How long of a dormancy period is sufficient?
    For how long would they need to have stopped the service before considering that they left? (this might involve some analysis beforehand) 
    Are they considered as having left at the START of the dormancy period (when they start becoming dormant), or only after they were dormant for   30 days (as per the example)?
    Are there different reasons available for leaving?  Are they all relevant?  Are some of them?  Are they logged appropriately - maybe some of them are logged as it is the first reason on a dropdown list?
+***
+
    
 
 
