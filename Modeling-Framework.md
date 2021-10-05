@@ -30,7 +30,7 @@ This serves to be a framework that can be followed when approaching a potential 
 
 3.  Investigate and decide the type of model that will be required:  
   Various classification and regression models exist, thus you need to decide on which ones you are interested in, and will be worthwhile investigating.
-  You might want to predict that a client will leave (classification), but you also need to interpret the model by human - this might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests   
+  You might want to predict that a client will leave (classification), but you also need the model to be interpreted by a human user, either with knowledge of machine learning, or a lay person - this might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests   
 
   What are the baseline measures you are trying to beat?  
   How are you evaluating the accuracy of the model?  Which measures and why?  
