@@ -2,7 +2,7 @@
 This serves to be a framework that can be followed when approaching a potential Supervised Machine Learning problem
 
 
-1.  Understand and  interrogate the Problem you are trying to solve:  
+## 1.  Understand and  interrogate the Problem you are trying to solve:  
    Are you trying to predict an event happening at some point in time? (a classification problem)  
        Are you trying to Quantify the event as well?
    Are you trying to predict how much of something is going to happen?  (A regression problem)
@@ -16,7 +16,7 @@ This serves to be a framework that can be followed when approaching a potential 
    What are some technical requirements around deployment of the model?  Do you have the data available in an automated manner?  Do you have a place to run this model with NO human intervention, unless something breaks
 
 
-2.  Define the target variable:  
+## 2.  Define the target variable:  
   A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of
 
 ***
@@ -31,7 +31,7 @@ This serves to be a framework that can be followed when approaching a potential 
    
 
 
-3.  Investigate and decide the type of model that will be required:  
+## 3.  Investigate and decide the type of model that will be required:  
   Various classification and regression models exist, thus you need to decide on which ones you are interested in, and will be worthwhile investigating.
   You might want to predict that a client will leave (classification), but you also need the model to be interpreted by a human user, either with knowledge of machine learning, or a lay person - this might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests   
 
