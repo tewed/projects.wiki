@@ -55,5 +55,11 @@ Note that throughout I will use the below example to provide further examples to
 ***
 
 
+
+SCORING FREQUENCY
+PREDICTION FREQUENCY
+PREDICTION TIME PERIOD (AHEAD OF TIME)
+LIVE BEHAVIOUR?
+
 References:
 https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
