@@ -4,7 +4,7 @@ This serves to be a framework that can be followed when approaching a potential 
 Note that throughout I will use the below example to provide further examples to how you can go about solving the problem:
 
 ***
-          _ A financial services firm has approached you to predict client attrition using machine learning_
+          A financial services firm has approached you to predict client attrition using machine learning
 ***
 
 
