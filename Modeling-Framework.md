@@ -1,6 +1,13 @@
 # A Framework for building a Supervised Machine Learning Model
 This serves to be a framework that can be followed when approaching a potential Supervised Machine Learning problem
 
+Note that throughout I will use the below example to provide further examples to how you can go about solving the problem:
+
+***
+          _ A financial services firm has approached you to predict client attrition using machine learning_
+***
+
+
 
 ## 1.  Understand and  interrogate the Problem you are trying to solve:  
    Are you trying to predict an event happening at some point in time? (a classification problem)  
@@ -20,12 +27,13 @@ This serves to be a framework that can be followed when approaching a potential 
   A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of
 
 ***
-###  Example: Predicting client attrition   
+###  Example:   
    Has a client left when they physically delete/close their account?  
    Or when they stop using your product and become dormant (for example, 30 days)? How long of a dormancy period is sufficient?  
    For how long would they need to have stopped the service before considering that they left? (this might involve some analysis beforehand) 
    Are they considered as having left at the START of the dormancy period (when they start becoming dormant), or only after they were dormant for   30 days (as per the example)?  
    Are there different reasons available for leaving?  Are they all relevant?  Are some of them?  Are they logged appropriately - maybe some of them are logged as it is the first reason on a dropdown list?
+   How long do you have to stage an intervention?  You want to know early enough beforehand to intervene and prevent the client leaving- this will influence how you structure the data you use to model and predict
 ***
 
    
@@ -33,6 +41,7 @@ This serves to be a framework that can be followed when approaching a potential 
 
 ## 3.  Investigate and decide the type of model that will be required:  
   Various classification and regression models exist, thus you need to decide on which ones you are interested in, and will be worthwhile investigating.
+  Do you need the model to be interpreted by a person?  How knowledgeable and trusting are they of machine learning?
   You might want to predict that a client will leave (classification), but you also need the model to be interpreted by a human user, either with knowledge of machine learning, or a lay person - this might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests   
 
   What are the baseline measures you are trying to beat?  
@@ -40,6 +49,12 @@ This serves to be a framework that can be followed when approaching a potential 
   What are acceptable criteria for the model and this measure? What is the baseline value you are trying to beat?    
   
   
+***
+   You might want to just decrease the current attrition rate, and any improvement on that rate will be sufficient.  
+   However - you want to decrease the rate you define as part of the target variable.  You might have been approached due to account closures rising, however, during your analysis you realise clients are also merely becoming dormant and not closing their accounts.  This is the rate you  need to compare with, not the initial problem raised
+
+***
+
 
 References:
 https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
