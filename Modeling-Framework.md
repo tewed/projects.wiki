@@ -14,7 +14,7 @@ Note that throughout I will use the below example to provide further examples to
        Are you trying to Quantify the event as well?
    Are you trying to predict how much of something is going to happen?  (A regression problem)
    Why are you trying to perform this prediction?  What benefit will it hold?  
-   _At this point you should be able to start asking questions around the ETHICS of the problem you are solving - see later_  
+   _At this point you should be able to start asking questions around the ETHICS of the problem you are solving - see point 2_  
    Why is a machine learning model the answer to this problem?  Why not a simpler solution?  What has previously been tried?  
    What is classified as success in this project (note, that this is NOT necessarily the same as a good model)?  Is it revenue, client acquisition targets etc.  Why is this classified as success?  
    What does the execution of the model look like?  Does someone have to take the model outputs and do something with it?  Will it be used to make certain decisions?  What are these decisions?  Why these decisions?  Is the business comfortable leaving the decision to the model?  At which point will they be?
@@ -22,9 +22,24 @@ Note that throughout I will use the below example to provide further examples to
 
    What are some technical requirements around deployment of the model?  Do you have the data available in an automated manner?  Do you have a place to run this model with NO human intervention, unless something breaks
 
+## 2. Ethical considerations (beforehand):  
 
-## 2.  Define the target variable:  
-  A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of
+Ethics are an important part of any machine learning problem, and care must be taken not to apply questionable ethical practices while working on, and solving a machine learning problem.  
+Some questions for consideration:  
+How was the data collected?  
+Are there concerns around how the data was collected wrt biases in the collection process?  Was it focused on a certain demographic, or excluding a particular demographic?  
+Do you have consent from the "data subjects" to analyse the data?  
+
+Is the data personally identifiable?  Is this an issue?  It might not always be an issue - if, for example, you need to use names to link to telephone numbers as part of trying to match people to phone numbers to contact them in case of an emergency, it is crucial to have it identifiable.  However, in trying to predict client attrition - not really needed.  In some instances, you also need it to be identifiable, to verify source data with the data you are analysing, however this should ideally need to only be in the minority of cases.  
+
+Are there any data points that can implicitly drive a bias in the data, although it doesnt directly reflect a bias?  Are these values strictly necessary?  An example of this will be are in which someone lives - due to various circumstances, it might be that certain population groups are concentrated in certain areas, and this might cause an implicit bias in the data.  
+
+How will you check for bias in the model results after the model has been implemented?  Do you have a particular measure, algorithm planned to use?    What would make sense?  If profiling - on which factors are you aiming to profile?  Are you applying the "Disparate impact" test?
+
+
+
+## 3.  Define the target variable:  
+  A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of:
 
 ***
 ###  Example:   
@@ -39,20 +54,19 @@ Note that throughout I will use the below example to provide further examples to
    
 
 
-## 3.  Investigate and decide the type of model that will be required:  
-  Various classification and regression models exist, thus you need to decide on which ones you are interested in, and will be worthwhile investigating.
-  Do you need the model to be interpreted by a person?  How knowledgeable and trusting are they of machine learning?  This might point you towards logistic regression, however methods exist that will help interpret more complex models like random forests (LIME for example)   
+## 4. Investigate and decide the type of model that will be required:
+Various classification and regression models exist; thus, you need to decide on which ones you are interested in and will be worthwhile investigating.  
+Do you need the model to be interpreted by a person? How knowledgeable and trusting are they of machine learning? These 2 questions might point you towards logistic regression, however methods exist that will help interpret more “black-box” models like a random forest (LIME for example).  Here, however, you also need to decide whether or not the extra complexity is ACTUALLY worth it – you might get better accuracy - but is it worth the extra time to build, interpret and score?
 
-  What are the baseline measures you are trying to beat?  
-  How are you evaluating the how well the model performs? Why these and not others?  
-  What are acceptable criteria for the model and this measure? What is the baseline value you are trying to beat?    
-  
-  
-***
-   You might want to just decrease the current attrition rate, and any improvement on that rate will be sufficient.  
-   However - you want to decrease the rate you define as part of the target variable.  You might have been approached due to account closures rising, however, during your analysis you realise clients are also merely becoming dormant and not closing their accounts.  This is the rate you  need to compare with, not the initial problem raised
+What are the baseline measures you are trying to beat?  By how much are you trying to beat it?  Why is this the baseline measure?
+How are you evaluating how well the model performs, technically? Why these measures and not others?  
+What are acceptable criteria for the model and this measure? What is the baseline value you are trying to beat?  
 
 ***
+You might want to just decrease the current attrition rate, and any improvement on that rate will be the target.
+However - you want to decrease the rate you DEFINE as part of the target variable. You might have been approached due to account closures rising, however, during your analysis you realise clients are also becoming dormant and not always closing their accounts. This new rate is the baseline you will compete with, not the initial problem raised
+***
+
 
 
 
