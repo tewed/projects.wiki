@@ -15,7 +15,16 @@ Since my experience primarily involves financial institutions, I have decided to
 
 
 ## 1.  Understand and  interrogate the Problem you are trying to solve:  
-   Are you trying to predict an event happening at some point in time? (a classification problem)  
+The first step is to start looking at the problem in a more specific manner and asking the stakeholder as much as possible information that can help you understand the problem at hand better.
+
+Why do they want you to approach this problem?  Why is it a problem?  Is it a problem?  
+  
+These might seem a bit philosophical (I mean, they approached you with a PROBLEM after all, why ask if it is a problem), but it is very important to ask at the right time, although the last question might require some investigation.  Understanding why it is a problem, or whether it is a real problem could help you in identifying your target group/variable.  
+  
+There might be some instances where they see a problem on some dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other behaviour is influencing the figures they see
+  
+
+ Are you trying to predict an event happening at some point in time? (a classification problem)  
        Are you trying to Quantify the event as well?
    Are you trying to predict how much of something is going to happen?  (A regression problem)
    Why are you trying to perform this prediction?  What benefit will it hold?  
