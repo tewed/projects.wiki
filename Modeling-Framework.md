@@ -1,7 +1,7 @@
 # A Framework for building a Supervised Machine Learning Model
 I have been in Data Science for a few years now, and researching and looking at various steps in building a machine learning model.  Something that has very little writing to it, is how to approach a problem, if you did not receive a “”Kaggle’ – like clean dataset, with a very specific success criteria, which is usually only linked to a performance metric.  
 
-I have thus decided to write a framework based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position.  
+I have thus decided to write a framework based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position.  Although I will touch on some technical points in this series, the aim is not to go through steps of building a machine learning model - that is something you can find through a quick Google search.
 
 The framework is by no means exhaustive but should serve as a starting point when approaching a problem at hand and help guide thinking when approaching any problem where a supervised approach might be required.  
 
