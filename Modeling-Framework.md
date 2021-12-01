@@ -14,7 +14,7 @@ Since my experience primarily involves financial institutions, I have decided to
 
 
 
-## 1.  Understand and  interrogate the Problem you are trying to solve:  
+## 1.  Understand and  interrogate the problem you are approaching:  
 The first step is to start looking at the problem in a more specific manner and asking the stakeholder as much as possible information that can help you understand the problem at hand better.
 
 Why do they want you to approach this problem?  Why is it a problem?  Is it a problem?  
