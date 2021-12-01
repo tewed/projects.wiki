@@ -1,10 +1,15 @@
 # A Framework for building a Supervised Machine Learning Model
-This serves to be a framework that can be followed when approaching a potential Supervised Machine Learning problem
+I have been in Data Science for a few years now, and researching and looking at various steps in building a machine learning model.  Something that has very little writing to it, is how to approach a problem, if you did not receive a “”Kaggle’ – like clean dataset, with a very specific success criteria, which is usually only linked to a performance metric.  
 
-Note that throughout I will use the below example to provide further examples to how you can go about solving the problem:
+I have thus decided to write a framework based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position.  
+
+The framework is by no means exhaustive but should serve as a starting point when approaching a problem at hand and help guide thinking when approaching any problem where a supervised approach might be required.  
+
+Since my experience primarily involves financial institutions, I have decided to work with a specific example provided below, as I believe it is a general concern for most organisations.  This example will be used to provide some more concrete examples of how to approach a particular portion of the problem you were approached with.  
+
 
 ***
-          A financial services firm has approached you to predict client attrition using machine learning
+          A financial services firm has approached you to predict client attrition
 ***
 
 
