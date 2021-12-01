@@ -9,7 +9,7 @@ Since my experience primarily involves financial institutions, I have decided to
 
 
 ***
-          One of your stakeholders has approached you to predict client attrition
+          One of your stakeholders has approached you to assist in preventing client attrition
 ***
 
 
