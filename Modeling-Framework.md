@@ -74,6 +74,7 @@ SCORING FREQUENCY
 PREDICTION FREQUENCY
 PREDICTION TIME PERIOD (AHEAD OF TIME)
 LIVE BEHAVIOUR?
+DATA EXTRACTION AND RULES FOR THE DATA
 
 References:
 https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
