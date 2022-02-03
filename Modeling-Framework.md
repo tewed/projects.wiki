@@ -37,11 +37,13 @@ There might be some instances where they see a problem on some dashboard, but up
 
 Why is a machine learning model the answer to this problem? Why not a simpler solution? What has previously been tried?
 This could prove valuable to define a benchmark for future use in your model
-What would be classified as success in this project (note, that this is NOT necessarily the same as a good model)? Is it revenue, client acquisition targets etc. Why is this classified as success?
+What would be classified as success in this project (note, that this is NOT necessarily the same as a good model)? Is it revenue, client acquisition targets etc. Why is this classified as success?  
+
 The success measures are what is important to your client, and should be to you too.  This is where the VALUE of having a model will be shown and proved.  A good AUC coefficient can only take you so far in convincing a lay-person of why a model is needed, and sometimes even that is not enough.
 
-What does the execution of the model look like? Does someone have to take the model outputs and do something with it? 
-This could influence how you go about defining your features and the types of models you use
+What does the execution of the model look like? Does someone have to take the model outputs and do something with it?  
+This could influence how you go about defining your features and the types of models you use  
+
 Will it be used to make certain decisions? What are these decisions? Why these decisions? Is the business comfortable leaving the decision to the model? At which point will they be? Do you need to interpret the results you are showing, or why the model provides a certain result?  
 
 It might be that the decisions will still default to a person at the start, and you would need to build trust in the model by running in parallel with the human’s decisions and explaining why the model made certain decisions vs what the human decision was is important for your use case. You might then need to tailor your model to align more to how the domain expert makes the decision, vs doing it on its own, or you need to show metrics that your model is actually better after running in parallel.
