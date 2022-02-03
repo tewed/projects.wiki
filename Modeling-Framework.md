@@ -1,15 +1,18 @@
-# A Framework for building a Supervised Machine Learning Model
-I have been in Data Science for a few years now, and researching and applying various steps involved in building a machine learning model.  Something that has very little writing to it (compared to how important it actually is), is how to approach a problem, if you did not receive a “Kaggle–like" clean dataset, with very specific success criteria (which is usually only linked to a performance metric).  
+# A Framework for Approaching a Machine Learning problem
 
-I have thus decided to write a framework based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position.  Although I will touch on some technical points in this series, the aim is not to go through steps of building a machine learning model - that is something you can find through a quick Google search.
+I have been in Data Science for a few years now (11 to be exact, and at that time it was called Data Mining), and researching and applying various steps involved in building machine learning model.   
 
-The framework is by no means exhaustive but should serve as a starting point when approaching a problem at hand and help guide thinking when approaching any problem where a supervised approach might be required.  
+Through all my years I have been involved in coaching and teaching newer entrants to the field, especially around the practicalities of applying what they know in a business setting and I have been astounded to see how little practical application is being taught in leading universities, and online courses.  More often than not, mention is made that “it is not as easy as this”, with no steps to help resolve this.  Considering the importance behind this, I am still amazed to this day about the lack of content on this subject, compared to the actual building of a model.  
 
-Since my experience primarily involves financial institutions, I have decided to work with a specific example provided below, as I believe it is a general concern for most organisations.  This example will be used to provide some more concrete examples of how to approach a particular portion of the problem you were approached with.  
+I have thus decided to write this series on how to approach a problem when presented, and to get to a stage where you can actually start building that shiny new model.  You do not receive a “Kaggle–like" clean dataset, with a clearly defined problem and a very specific success criteria  (which is usually only linked to a performance metric chosen for some or other reason).  
 
+The framework presented is based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position. Although I will touch on some technical points in this series, the aim is not to go through steps of building a machine learning model - that is something you can find easily through a quick Google search.  
+  
+The framework is by no means exhaustive but should serve as a starting point when approaching a problem at hand and help guide thinking when attempting to solve a problem presented by business.
+Since my experience primarily involves financial institutions, I have decided to work with the specific example provided below, as I believe it is a general concern for most organisations. This example will be used to provide some concrete examples of how to approach a particular portion of the problem you were presented with.
 
 ***
-          One of your clients has approached you to assist in preventing client attrition
+      One of your clients has approached you to assist in preventing client attrition
 ***
 
 
