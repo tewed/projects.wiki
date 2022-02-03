@@ -96,11 +96,13 @@ However - you want to decrease the rate you DEFINE as part of the target variabl
 
 
 
-SCORING FREQUENCY
-PREDICTION FREQUENCY
-PREDICTION TIME PERIOD (AHEAD OF TIME)
-LIVE BEHAVIOUR?
-DATA EXTRACTION AND RULES FOR THE DATA
+SCORING FREQUENCY  
+PREDICTION FREQUENCY  
+PREDICTION TIME PERIOD (AHEAD OF TIME)  
+LIVE BEHAVIOUR?  
+DATA EXTRACTION AND RULES FOR THE DATA  
+PRESENTING THE MODEL
+
 
 References:
 https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
