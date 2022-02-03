@@ -59,6 +59,14 @@ How will you check for bias in the model results after the model has been implem
 ## 3.  Define the target variable:  
   A robust definition of the target variable needs to be compiled, to ensure that the problem you are trying to solve, is captured sufficiently.  This can greatly depend on the exact problem you are trying to solve, so I add an example below with questions to think of:
 
+Are you trying to predict an event happening at some point in time? 
+Closures in a specific month, on a specific date (a classification problem)
+Are you trying to Quantify the event as well? Are you trying to predict how much of something is going to happen? (A regression problem) Why are you trying to perform this prediction? What benefit will it hold?
+Are you trying to predict an event happening at some point in time? 
+Closures in a specific month, on a specific date (a classification problem)
+Are you trying to Quantify the event as well? Are you trying to predict how much of something is going to happen? (A regression problem) Why are you trying to perform this prediction? What benefit will it hold?
+
+
 ***
 ###  Example:   
    Has a client left when they physically delete/close their account?  
