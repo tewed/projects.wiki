@@ -67,9 +67,9 @@ You might need to speak to other people in the team on where to find data that w
 
 > Do you have a place to run this model with _no_ human intervention, unless something breaks – also called a Production environment?  
 
-This is one of the most important aspects you need to consider.  Manually scoring a model every month might not seem like a big deal, but if you have 10/15 things that _need_ to run every month/week/day - your time can get consumed by operational processes very easily, rather than you adding incremental value.
+This is one of the most important aspects you need to consider.  Manually scoring a model every month might not seem like a big deal, but if you have 10..15..20..25.. things that _need_ to run every month/week/day/hour - your time can get consumed by operational processes very quickly and easily.   Rather than you adding incremental value, you are then relinquished to maintain- and ensure all the projects finish processing on time.
 
-At this point you should also be able to start asking questions around the _ethics_ of the problem you are solving.  Some considerations are mentioned in the section.
+At this point you should also be able to start thinking and asking questions around the _ethics_ of the problem you are solving.  Some considerations are mentioned in the section.
 
 
 ***
