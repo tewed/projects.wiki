@@ -18,16 +18,15 @@ Since my experience primarily involves financial institutions, I have decided to
 
 
 ## 1.  Understand and  interrogate the problem you are approaching:  
-Start interrogating the problem you were presented with in a more specific manner.  Ask as much information around the problem as you need to, to ensure you have a FULL understanding of what is going on and potentially what the impact will be in future.
+Start interrogating the problem you were presented with by getting more specific.  Ask as much information around the problem as you need to, to ensure you have a FULL understanding of what is going on and potentially what the impact will be in future.
 
-### Stakeholder Questions:  
+### Some questions to prompt both your, and your stakeholder's thinking:  
 
-Some questions to prompt thinking:  
-What is the problem?
-IS it a problem at all?
-Why is it a problem?
-Where is the problem, specifically?
-Why do they want you to approach this problem? 
+What is the problem?  
+IS it a problem at all?  
+Why is it a problem?  
+Where is the problem, specifically?  
+Why do they want you to approach this problem?  
 
 These questions might all seem a bit philosophical and useless to ask (they did approach you with a PROBLEM after all), but these are very important to ask at the right time.  Some of the questions you might not be able to get an answer to and it needs further investigation – that is fine.  It will also force the stakeholder to think about what is going on, or it will show you that they have put some thought into it before approaching you, rather than coming in a panic because their boss told them to do something.  
 
