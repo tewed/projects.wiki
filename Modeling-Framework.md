@@ -11,49 +11,68 @@ The framework presented is based on my experience working for large financial in
 The framework is by no means exhaustive but should serve as a starting point when approaching a problem at hand and help guide thinking when attempting to solve a problem presented by business.
 Since my experience primarily involves financial institutions, I have decided to work with the specific example provided below, as I believe it is a general concern for most organisations. This example will be used to provide some concrete examples of how to approach a particular portion of the problem you were presented with.
 
+
+Let's consider the below scenario:  
 ***
-      One of your clients has approached you to assist in preventing client attrition
+      One of your clients has approached you to assist in preventing client attrition.
 ***
 
 
 
 ## 1.  Understand and  interrogate the problem you are approaching:  
-Start interrogating the problem you were presented with by getting more specific.  Ask as much information around the problem as you need to, to ensure you have a FULL understanding of what is going on and potentially what the impact will be in future.
+Start interrogating the problem you were presented with by getting more specific.  Ask as much information around the problem as you need to, to ensure you have a _full_ understanding of what is going on and potentially what the impact will be in future.
 
 ### Some questions to prompt both your, and your stakeholder's thinking:  
 
-What is the problem?  
-IS it a problem at all?  
-Why is it a problem?  
-Where is the problem, specifically?  
-Why do they want you to approach this problem?  
+> What is the problem?  Is it a problem at all?  
+> How did the stakeholder come to identify this problem?  
+> Why is this a problem?  
+> Where is the problem, specifically?  
+> Why do they want you to approach this problem?  
 
-These questions might all seem a bit philosophical and useless to ask (they did approach you with a PROBLEM after all), but these are very important to ask at the right time.  Some of the questions you might not be able to get an answer to and it needs further investigation – that is fine.  It will also force the stakeholder to think about what is going on, or it will show you that they have put some thought into it before approaching you, rather than coming in a panic because their boss told them to do something.  
+These questions might all seem a bit philosophical and useless to ask (they did approach you with a _problem_ after all), but they are very important to ask at the right time.  Some of the questions you might not be able to get an answer to and it would need further investigation – that is fine.  It will also force the stakeholder to think about what is going on, or it will show you that they have put some thought into it before approaching you, rather than coming in a panic because their boss told them to do something.  
 
-Understanding why it is a problem or whether it is a problem, could help you define your predictor variable or target group, or even nullify the work they are expecting you to do completely.  
+Understanding why it is a problem or whether it is a problem, could help you define your predictor variable or target group, or even nullify the project in its entirety.  
 
-There might be some instances where they see a problem on some dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behaviour is influencing the figures they see (for instance bulk closures of dormant accounts).
+There might be some instances where they see a problem on a dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behaviour is influencing the figures they see (for instance bulk closures of dormant accounts).
 
-Why is a machine learning model the answer to this problem? Why not a simpler solution? What has previously been tried?
-This could prove valuable to define a benchmark for future use in your model
-What would be classified as success in this project (note, that this is NOT necessarily the same as a good model)? Is it revenue, client acquisition targets etc. Why is this classified as success?  
+> Why is a machine learning model the answer to this problem? Why not a simpler solution? What has previously been tried?  
+This could prove valuable to define a benchmark for future use in your model.  
+> What would be classified as success in this project (note, that this is NOT necessarily the same as a good model)? Is it revenue, client retention targets improving or anything else? Why is this classified as success?  
 
-The success measures are what is important to your client, and should be to you too.  This is where the VALUE of having a model will be shown and proved.  A good AUC coefficient can only take you so far in convincing a lay-person of why a model is needed, and sometimes even that is not enough.
+The success measures are what is important to your client, and should be to you too.  This is where the _value_ of having a model will be shown and proved.  A good AUC can only take you so far in convincing a lay-person of why a model is needed or better, and often only having that is not good enough.
 
-What does the execution of the model look like? Does someone have to take the model outputs and do something with it?  
-This could influence how you go about defining your features and the types of models you use  
+> What does the execution of the model look like? 
+> Does someone have to take the model outputs and do something with it?  
 
-Will it be used to make certain decisions? What are these decisions? Why these decisions? Is the business comfortable leaving the decision to the model? At which point will they be? Do you need to interpret the results you are showing, or why the model provides a certain result?  
+This could influence how you go about defining your features and the types of models you use.  
 
-It might be that the decisions will still default to a person at the start, and you would need to build trust in the model by running in parallel with the human’s decisions and explaining why the model made certain decisions vs what the human decision was is important for your use case. You might then need to tailor your model to align more to how the domain expert makes the decision, vs doing it on its own, or you need to show metrics that your model is actually better after running in parallel.
+> Will the model be used to make certain decisions? What are these decisions? Why these decisions?  
+> Is the business comfortable leaving the decision to the model? At which point will they be?  
+> Do you need to interpret the results you are showing, or why the model provides a certain result?  
+
+It might be that the decisions will still default to a person at first, and you would need to build trust in the model by running in parallel with the human’s decisions. Explaining why the model made certain decisions vs what the human decision was would be important in that instance. You might then need to tailor your model to align more to how the domain expert makes the decision vs doing it on its own. You might also need to show metrics that your model actually performed better when running in parallel and making decisions.
 
 ### Technical Questions  
 
-These questions are around the practical considerations YOU need to take into account around the model, should you need to take it further.  
+These questions are around some the practical considerations _you_ (as the data scientist) would need to take into account around the model, should the project go further after engaging with the stakeholder.  I might go into detail on the below at a later point, but right now I believe there is enough written about it out there, to consider depending on your unique scenario.
 
-What are some technical requirements around deployment of the model? To your knowledge, do you have the correct data available in an automated manner? Can you get the data you need? Do you have a place to run this model with NO human intervention, unless something breaks – also called a Production environment?
+> What are some technical requirements around deployment of the model?  
 
-At this point you should be able to start asking questions around the ETHICS of the problem you are solving – see the next instalment (point 2)
+Infrastructure, environment, software versioning etc  
+
+> To your knowledge, do you have the correct data available in an automated manner? Can you get the data you need?  
+
+You might need to speak to other people in the team on where to find data that will fit your use case, or to align to the problem at hand.  
+
+> Do you have a place to run this model with _no_ human intervention, unless something breaks – also called a Production environment?  
+
+This is one of the most important aspects you need to consider.  Manually scoring a model every month might not seem like a big deal, but if you have 10/15 things that _need_ to run every month/week/day - your time can get consumed by operational processes very easily, rather than you adding incremental value.
+
+At this point you should also be able to start asking questions around the _ethics_ of the problem you are solving.  Some considerations are mentioned in the section.
+
+
+***
 
 
 ## 2. Ethical considerations (beforehand):  
