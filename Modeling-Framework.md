@@ -26,6 +26,7 @@ Start interrogating the problem you were presented with by getting more specific
 
 > What is the problem?  Is it a problem at all?  
 > How did the stakeholder come to identify this problem?  
+> Is this a new problem?  
 > Why is this a problem?  
 > Where is the problem, specifically?  
 > Why do they want you to approach this problem?  
@@ -34,11 +35,22 @@ These questions might all seem a bit philosophical and useless to ask (they did 
 
 Understanding why it is a problem or whether it is a problem, could help you define your predictor variable or target group, or even nullify the project in its entirety.  
 
-There might be some instances where they see a problem on a dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behaviour is influencing the figures they see (for instance bulk closures of dormant accounts).
+There might be some instances where they see a specific metric on a dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behaviour is influencing the figures they see.  
+
+***
+      Bulk closures of dormant accounts might have caused a sudden spike in the attrition rate.  
+          This is not to say that accounts closing is _not_ an issue, however.  
+
+      It could also be that a new measure was developed and not sufficiently tested and sense checked, 
+          which could then be that a metric was miscalculated.
+***
+
 
 > Why is a machine learning model the answer to this problem? Why not a simpler solution? What has previously been tried?  
+
 This could prove valuable to define a benchmark for future use in your model.  
-> What would be classified as success in this project (note, that this is NOT necessarily the same as a good model)? Is it revenue, client retention targets improving or anything else? Why is this classified as success?  
+
+> What would be classified as success in this project (note, that this is _not_ necessarily the same as a good model/solution)? Is it revenue, client retention targets being improved or anything else? Why is this classified as success?  
 
 The success measures are what is important to your client, and should be to you too.  This is where the _value_ of having a model will be shown and proved.  A good AUC can only take you so far in convincing a lay-person of why a model is needed or better, and often only having that is not good enough.
 
