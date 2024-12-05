@@ -4,18 +4,18 @@ I have been in Data Science for a few years now (11 to be exact - at that time i
 
 I have been involved in coaching and teaching newer entrants to the field over the years, especially around the practicalities of applying what they know in a business setting.  I am astounded to see how little practical application is being taught in leading universities and online courses.  More often than not, mention is made that “it is not as easy as this”, with no steps to help resolve this or guide you through it.  Considering the importance behind knowing how to go about applying your skills in the real world, I am amazed to this day about the lack of content on this subject, compared to content on the actual building of a model.  
 
-I have thus decided to write this series on how to approach a problem when presented, and to get to a stage where you can actually start building that shiny new model.  You do not receive a “Kaggle–like" clean dataset, with a clearly defined problem and a very specific success criteria  (which is usually only linked to a performance metric chosen for some or other reason) when you are in a large organisation.  You need to do some of your own legwork to get to that stage.  
+I have thus decided to write this series on how to approach a problem when presented, and to get to a stage where you can actually start building that shiny new model.  You do not receive a “Kaggle–like" clean dataset, with a clearly defined problem and a very specific success criteria  (which is usually only linked to a performance metric chosen for some or other reason) when you are in a large organization.  You need to do some of your own legwork to get to that stage.  
 
 The framework presented is based on my experience working for large financial institutions, to help new Data Scientists bridge the gap between theory and practice when walking into a new position, and into a new field or into the working world. Although I will touch on some technical points in this series, the aim is not to go through steps of coding and building a machine learning model - that is something you can find easily through a quick Google search.  The goal is to help guide the thinking of Data Scientists to solve a real world problem they might face in the workplace.
   
-The framework is by no means exhaustive, or reflective of every organisation out there, but should serve as a starting point when approaching a problem at hand and guide your thinking when attempting to solve a problem presented by business stakeholders.  
+The framework is by no means exhaustive, or reflective of every organization out there, but should serve as a starting point when approaching a problem at hand and guide your thinking when attempting to solve a problem presented by business stakeholders.  
 
-Since my experience primarily involves financial institutions, I have decided to work with the specific example provided below, as I believe it is a general concern for most organisations. This example will be used to provide some concrete examples of how to approach a particular portion of the problem you are presented with.
+Since my experience primarily involves financial institutions, I have decided to work with the specific example provided below, as I believe it is a general concern for most organizations. This example will be used to provide some concrete examples of how to approach a particular portion of the problem you are presented with.
 
 
 Let's consider the below scenario:  
 ***
-      One of your clients has approached you to assist in preventing client attrition.
+      One of your clients has approached you to assist in preventing client churn.
 ***
 
 
@@ -36,7 +36,7 @@ These questions might all seem a bit philosophical and useless to ask (they did 
 
 Understanding why it is a problem or whether it is a problem, could help you define your predictor variable or target group, or even nullify the project in its entirety.  
 
-There might be some instances where they see a specific metric on a dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behaviour is influencing the figures they see.  
+There might be some instances where they see a specific metric on a dashboard, but upon investigation, it might mean that the dashboard has some inaccuracies, or some other anomalous behavior is influencing the figures they see.  
 
 ***
       Bulk closures of dormant accounts might have caused a sudden spike in the attrition rate.  
