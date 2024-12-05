@@ -150,7 +150,7 @@ PREDICTION TIME PERIOD (AHEAD OF TIME)
 LIVE BEHAVIOUR?  
 DATA EXTRACTION AND RULES FOR THE DATA  
 PRESENTING THE MODEL
-
+VALIDATING/VETTING the Model
 
 References:
 https://searchenterpriseai.techtarget.com/feature/How-to-build-a-machine-learning-model-in-7-steps
